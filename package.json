@@ -14,10 +14,10 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "hello": "node hello.ts",
+    "hello": "node src/hello.ts",
     "tsx": "npx tsx src/hello.ts",
     "typecheck": "tsc --noEmit",
-    "server": "node server.ts",
+    "server": "node src/server.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {

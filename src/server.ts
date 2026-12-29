@@ -1,5 +1,6 @@
 const http = require('node:http');
 
+// PORT=〇〇 npm run server でポートを指定してローカルサーバー起動
 const PORT = Number(process.env.PORT ?? 3000);
 
 const server = http.createServer((req: any, res: any) => {
