@@ -5,7 +5,7 @@ const PORT = Number(process.env.PORT ?? 3000);
 
 const server = http.createServer((req: any, res: any) => {
   const url = new URL(req.url ?? '/', 'http://localhost');
-  console.log(`${req.method} http://localhost:3000${url.pathname}`);
+  console.log(`${req.method} http://localhost:${PORT}${url.pathname}`);
 
   if (url.pathname === '/time') {
     res.writeHead(200, { 'Content-type': 'application/json' });
